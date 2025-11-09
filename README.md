@@ -10,12 +10,16 @@ helpful).
 ## The riddles
 
 - [Blue eyes](riddles/eyes.md)
+- [Bridge crossing](riddles/bridge.md)
 - [Circular palace](riddles/palace.md)
+- [Counterfeit coins](riddles/coins.md)
 - [Cursed temple](riddles/temple.md)
 - [Devil's chessboard](riddles/chess.md)
 - [Greedy pirates](riddles/pirates.md)
+- [Island of truth](riddles/island.md)
 - [Knight and knave](riddles/knight.md)
 - [Last man standing](riddles/last.md)
+- [Poisoned wine](riddles/wine.md)
 - [Prisoners and a light bulb](riddles/bulb.md)
 - [Prisoners with hats](riddles/hats.md)
 - [Sphere and tetrahedron](riddles/sphere.md)
